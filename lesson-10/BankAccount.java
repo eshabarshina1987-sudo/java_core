@@ -22,4 +22,5 @@ public class BankAccount {
     void getBalance () {
         System.out.println("ID клиента: "+clientId+"\nНомер счета: "+accountNumber+"\nТекущий баланс: "+balance);
     }
+    
 }
