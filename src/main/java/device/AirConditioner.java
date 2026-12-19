@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
+package device;
 
-public class AirConditioner {
+public class AirConditioner extends Device{
+    private boolean isOn;
+
+    public AirConditioner(boolean state) {
+        super(state);
+    }
 }

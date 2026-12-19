@@ -1,4 +1,7 @@
 package report;
 
-public interface Report {
+interface Report {
+    void generate();
+    void print();
+    void check();
 }

@@ -1,24 +1,11 @@
-public class Lamp implements SmartDevice{
+package device;
+
+public class Lamp extends Device {
     private boolean isOn;
 
-    @Override
-    public void turnOn() {
-        System.out.println("Лампа включена");
-        isOn = true;
+    public Lamp(boolean state) {
+        super(state);
     }
 
-    @Override
-    public void turnOff() {
-        System.out.println("Лампа выключена");
-        isOn = false;
-    }
-
-    @Override
-    public void isOn() {
-        if (isOn) {
-            System.out.println("Лампа включена");
-        } else {
-            System.out.println("Лампа выключена");
-        }
-    }
 }
+

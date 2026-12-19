@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
+package device;
 
-public class Television {
+public class Television extends Device{
+    private boolean isOn;
+
+    public Television(boolean state) {
+        super(state);
+    }
 }
