@@ -1,7 +1,4 @@
-import product.CardPayment;
-import product.CashPayment;
-import product.ElsomPayment;
-import product.Payment;
+import product.*;
 
 //1. Способы оплаты — Обработайте список платежей картой, наличными и Элсомом через общий тип Payment
 public class HomeWork11 {
@@ -19,5 +16,17 @@ public class HomeWork11 {
             total += amount;
         }
         System.out.println("Итого: " + total);
+
+        PaymentStatus p = PaymentStatus.CREATED;
+        System.out.println(p.name());
+        System.out.println(p.ordinal());
+        System.out.println(p.getState());
+
+        String action = switch (p) {
+            case CREATED -> "Начать обработку";
+            case IN_PROGRESS -> "Завершить выполнение";
+            case COMPLETED -> "Архивировать платеж";
+        };
+        System.out.println(action);
     }
 }
